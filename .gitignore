@@ -3,6 +3,11 @@
 !/.gitignore
 !/README.md
 !/LICENSE
+!/media/
+!/media/screenshots/
+!/media/screenshots/ledger.png
+!/media/screenshots/statistics.png
+!/media/screenshots/assets.png
 !/app/
 !/app/.gitignore
 !/app/.metadata
